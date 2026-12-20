@@ -1,0 +1,47 @@
+[
+  {
+    "id": "rbx-25",
+    "amount": 25,
+    "price": 4500
+  },
+  {
+    "id": "rbx-50",
+    "amount": 50,
+    "price": 9000
+  },
+  {
+    "id": "rbx-80",
+    "amount": 80,
+    "price": 14500
+  },
+  {
+    "id": "rbx-100",
+    "amount": 100,
+    "price": 17000
+  },
+    {
+    "id": "rbx-200",
+    "amount": 200,
+    "price": 34000
+  },
+    {
+    "id": "rbx-300",
+    "amount": 300,
+    "price": 51000
+  },
+    {
+    "id": "rbx-400",
+    "amount": 400,
+    "price": 68000
+  },
+  {
+    "id": "rbx-500",
+    "amount": 500,
+    "price": 82500
+  },
+  {
+    "id": "rbx-1000",
+    "amount": 1000,
+    "price": 160000
+  }
+]

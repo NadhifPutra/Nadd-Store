@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nadd Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Top Up Robux by NaddStore</h1>
+    <p>Proses cepat, aman, dan terpercaya.</p>
+  </header>
+
+  <main>
+    <!-- 1. Input Akun -->
+    <section>
+      <h2>1. Masukkan Akun Roblox</h2>
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Contoh: @naddstore" required>
+      </div>
+      <div class="form-group">
+        <label for="displayName">Display Name</label>
+        <input type="text" id="displayName" placeholder="Contoh: naddrobux" required>
+      </div>
+    </section>
+
+    <!-- 2. Daftar Paket (diisi otomatis oleh JS dari packages.json) -->
+    <section>
+      <h2>2. Pilih Nominal</h2>
+      <div id="package-list"></div>
+    </section>
+
+    <!-- 3. Metode Pembayaran (diisi otomatis oleh JS dari payments.json) -->
+    <section>
+      <h2>3. Pilih Metode Pembayaran</h2>
+      <div id="payment-list"></div>
+      <p id="payment-info" class="muted-note">Belum ada metode pembayaran dipilih.</p>
+    </section>
+
+    <!-- 4. Ringkasan & Tombol Pesan -->
+    <section class="card">
+      <h2>4. Ringkasan Pesanan</h2>
+
+      <p>Username: <strong id="summary-username">-</strong></p>
+      <p>Display Roblox: <strong id="summary-display">-</strong></p>
+      <p>Paket dipilih: <strong id="selected-package">-</strong></p>
+      <p>Pembayaran: <strong id="selected-payment">-</strong></p>
+      <p>Total harga: <strong id="total-price">Rp 0</strong></p>
+
+      <ul class="order-notes">
+        <li>Pastikan akun Roblox berusia 18–21.</li>
+        <li>Pastikan Username dan Display benar.</li>
+        <li>Pastikan akun tidak limit.</li>
+        <li>Kesalahan memasukkan data bukan tanggung jawab kami.</li>
+      </ul>
+
+      <button type="button" id="order-btn">Pesan via WhatsApp</button>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

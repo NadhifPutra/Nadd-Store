@@ -1,0 +1,34 @@
+[
+  {
+    "id": "QRIS",
+    "name": "QRIS",
+    "category": "All Payment",
+    "logo": "assets/payments/QRIS.jpeg",
+    "account": "Scan QR di chat admin",
+    "holder": "Naddstore"
+  },
+  {
+    "id": "DANA",
+    "name": "DANA",
+    "category": "E-Wallet",
+    "logo": "assets/payments/DANA.jpeg",
+    "account": "0821-3231-3588",
+    "holder": "FARIDA ELBAS"
+  },
+  {
+    "id": "GOPAY",
+    "name": "GoPay",
+    "category": "E-Wallet",
+    "logo": "assets/payments/GOPAY.jpeg",
+    "account": "0821-3231-3588",
+    "holder": "NADHIF PUTRA MADANI"
+  },
+  {
+    "id": "BCA",
+    "name": "Bank BCA",
+    "category": "Transfer Bank",
+    "logo": "assets/payments/BCA.jpeg",
+    "account": "1931218587",
+    "holder": "NADHIF PUTRA MADANI"
+  }
+]
